@@ -1,91 +1,142 @@
-<h1 align="center">👋 Hey, I'm Hamdhan Murshid</h1>
-<h3 align="center">🚀 Founder of <a href="https://classicbeatz.netlify.app" target="_blank">ClassicBeatz</a></h3>
+# Hey there! I'm Hamdhan Murshid 👋
+
+### `Freelance Web Designer & Developer • Digital Marketer • Creative Designer`
 
 <p align="center">
-Graphic Designer • Web Developer • Digital Marketer  
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Turning+Ideas+Into+Digital+Experiences;Building+Things+For+The+Web;Designing+With+Creativity;Exploring+AI+And+New+Technologies;Always+Learning%2C+Always+Building." />
 </p>
 
----
-
-### About Me
-
-- Passionate about creativity & technology  
-- Leading **ClassicBeatz**, a creative agency helping brands grow with design and AI-powered marketing  
-- Based in **Sri Lanka**  
-- Love building digital brands that actually perform  
-- Mission: **Turn ideas into impact**  
-
----
-
-### Growth & Goals
-
-- Currently Pursuing: **Bachelor of Information Technology (BIT)** @ **UCSC**  
-- Currently Learning: **Advanced Full-Stack Development & Creative Automation**  
-- Career Goal: **Full-Stack Developer & AI Engineer**  
-- Open To: **Collaboration on web, design, marketing automation & creative projects**
-
----
-
-### What I Do
-
-| Expertise | Tools / Skills |
-|--------------|------------------|
-| Branding & Identity | Photoshop, Illustrator, Figma |
-| Web Design & Development | HTML, CSS, JS, PHP, WordPress |
-| Digital Marketing | Meta Ads, SEO, Email Marketing |
-
----
-
-### My Projects
-- [classicbeatz.netlify.app](https://classicbeatz.netlify.app)
-- Smart Client Portal *(coming soon)*  
-- Social Media Campaigns for Local Startups  
-
----
-
-### Tech Stack
-
 <p align="center">
-  <marquee behavior="scroll" direction="left" scrollamount="6" loop="infinite">
-    <img src="https://skillicons.dev/icons?i=html,css,js,php,wordpress,figma,photoshop,illustrator,github,react,nodejs,mysql,python,ai" height="45" alt="Tech Stack" />
-  </marquee>
-</p>
-
----
-
-### GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=HamdhanMurshid&show_icons=true&theme=radical" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=HamdhanMurshid&theme=radical" alt="GitHub Streak" />
-</p>
-
----
-
-### Connect With Me
-
-<p align="center">
-  <a href="https://www.instagram.com/classicbeatzofficialz" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-@classicbeatzofficialz-E4405F?style=for-the-badge&logo=instagram" alt="Instagram">
+  <a href="https://classicbeatz.netlify.app">
+    <img src="https://img.shields.io/badge/Explore-ClassicBeatz-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
-  <a href="https://web.facebook.com/classicbeatzofficial" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-ClassicBeatzOfficial-1877F2?style=for-the-badge&logo=facebook" alt="Facebook">
+  <img src="https://img.shields.io/badge/Based_in-Sri_Lanka-0EA5E9?style=for-the-badge" />
+  <img src="https://komarev.com/ghpvc/?username=HamdhanMurshid&style=for-the-badge&color=2563EB&label=VISITORS" />
+</p>
+
+---
+
+## A Little About Me
+
+I'm someone who enjoys turning random ideas into something people can actually use.
+
+I started my journey with graphic design back in 2021. What began as an interest in creativity slowly turned into a bigger passion for technology, web development, and digital experiences.
+
+These days, you'll find me writing code, experimenting with new tools, working on creative projects, or probably exploring something I haven't tried before.
+
+A few things about my journey:
+
+- 🌐 Taking on projects as a **Freelance Web Developer**
+- 🎓 Pursuing my **Bachelor of Information Technology (BIT) at UCSC**
+- 💻 Currently participating in the **STEM LINK AI SE Program**
+- 🚀 Building my creative brand, **ClassicBeatz**
+- 🤖 Curious about AI, automation, and the future of technology
+- 🌍 Always interested in meeting creative minds and collaborating on interesting ideas
+
+---
+
+## What Keeps Me Busy
+
+<details>
+<summary><b>💻 Building for the Web</b></summary>
+<br/>
+From designing interfaces to developing backend functionality, I enjoy the entire process of bringing web applications to life.
+</details>
+
+<details>
+<summary><b>🎨 Creating Visual Experiences</b></summary>
+<br/>
+I love turning simple concepts into meaningful visuals, brand identities, and designs that communicate.
+</details>
+
+<details>
+<summary><b>🚀 Growing ClassicBeatz</b></summary>
+<br/>
+A creative journey where design, web development, and digital marketing come together to help businesses grow online.
+<br/><br/>
+<a href="https://classicbeatz.netlify.app">Visit ClassicBeatz →</a>
+</details>
+
+<details>
+<summary><b>🤖 Exploring What's Next</b></summary>
+<br/>
+AI tools, creative automation, SaaS ideas, and technologies that make building things smarter and more interesting.
+</details>
+
+---
+
+## My Toolbox
+
+<p align="center">
+  <b>Languages & Development</b><br/><br/>
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,python,react,nextjs,nodejs,laravel,mysql" />
+</p>
+
+<p align="center">
+  <b>Design & Creativity</b><br/><br/>
+  <img src="https://skillicons.dev/icons?i=figma,photoshop,illustrator,wordpress" />
+</p>
+
+<p align="center">
+  <b>Tools I Build With</b><br/><br/>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux" />
+</p>
+
+---
+
+## Things I've Been Building
+
+**🌐 ClassicBeatz**
+
+A creative digital brand bringing together design, web development, and digital marketing.
+BUILD. AUTOMATE. GROW
+
+[Check it out →](https://classicbeatz.netlify.app)
+
+**📚 Combined Maths LMS (mathsbrand.lk**
+
+Working on an educational platform focused on making learning more accessible through technology.
+
+---
+
+## My GitHub Activity
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=HamdhanMurshid&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=HamdhanMurshid&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HamdhanMurshid&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## Let's Connect!
+
+I'm always happy to connect with developers, designers, entrepreneurs, and people who love building cool things.
+
+<p align="center">
+  <a href="https://www.instagram.com/classicbeatzofficialz">
+    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
-  <a href="https://wa.me/+94741197336" target="_blank">
-    <img src="https://img.shields.io/badge/WhatsApp-Chat%20Now-25D366?style=for-the-badge&logo=whatsapp" alt="WhatsApp">
+  <a href="https://web.facebook.com/classicbeatzofficial">
+    <img src="https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
+  </a>
+  <a href="https://wa.me/94741197336">
+    <img src="https://img.shields.io/badge/WhatsApp-Say_Hello-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
   </a>
   <a href="mailto:classicbeatz1111@gmail.com">
-    <img src="https://img.shields.io/badge/Email-classicbeatz1111@gmail.com-EA4335?style=for-the-badge&logo=gmail" alt="Email">
+    <img src="https://img.shields.io/badge/Email-Drop_a_Message-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
 ---
 
-### Fun
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="70px">
-</p>
-
-<p align="center">
-  <i>“Design That Converts. Marketing That Connects”</i>
+  <b>Still learning. Still creating. Still figuring things out.</b>
+  <br/><br/>
+  <i>"The best way to predict the future is to build something for it."</i>
+  <br/><br/>
+  ⭐ Thanks for stopping by. Have a look around!
 </p>
