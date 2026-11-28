@@ -69,7 +69,7 @@ AI tools, creative automation, SaaS ideas, and technologies that make building t
 
 <p align="center">
   <b>Languages & Development</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,python,react,nextjs,nodejs,laravel,mysql" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,python,java,react,nextjs,nodejs,laravel,mysql" />
 </p>
 
 <p align="center">
@@ -79,7 +79,8 @@ AI tools, creative automation, SaaS ideas, and technologies that make building t
 
 <p align="center">
   <b>Tools I Build With</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+  <img src="https://img.shields.io/badge/Antigravity-4285F4?style=flat-square&logo=google&logoColor=white" />
 </p>
 
 ---
