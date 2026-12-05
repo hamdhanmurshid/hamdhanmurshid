@@ -126,7 +126,7 @@ I'm always happy to connect with developers, designers, entrepreneurs, and peopl
   <a href="https://web.facebook.com/classicbeatzofficial">
     <img src="https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
   </a>
-  <a href="https://wa.me/94741197336">
+  <a href="https://wa.me/94773816960">
     <img src="https://img.shields.io/badge/WhatsApp-Say_Hello-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
   </a>
   <a href="mailto:classicbeatz1111@gmail.com">
